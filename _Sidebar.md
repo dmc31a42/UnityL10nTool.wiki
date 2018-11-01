@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/dmc31a42/UnityL10nTool/wiki)
 ## For translater
 * Main page
 * Font Asset
