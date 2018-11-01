@@ -1,7 +1,7 @@
-# Welcome to 'Unity Localization Tool' wiki
-Unity Localization Tool(Abbr. UnityL10nTool, ULT) is free, open-source program designed to analysis, modify font and text asset of unity engine based game and make a patcher to use immediately.
+# '유니티 우리말화 도구' 위키에 오신 것을 환영합니다.
+유니티 우리말화 도구(Unity Localization Tool; 줄여서 UnityL10nTool, ULT)는 유니티 엔진으로 만든 게임의 폰트와 언어 파일을 분석하고 수정하고 즉시 사용할 수 있는 패처를 만들어주는 무료, 오픈소스 프로그램입니다.
 
-UnityL10nTool make it easy for translater who does not know about programming but want to translate unity engine based game personally to publish patcher.
+유니티 우리말화 도구는 프로그래밍을 모르지만 유니티 엔진으로 만들어진 게임을 개인적으로 번역하여 패처를 배포하고자 하는 번역가를 위해 만들어졌습니다.
 
 Also, It would be helpful for programmer to programming whois own patcher using Unity Assets Bundle Extractor.(Abbr. UABE; https://github.com/DerPopo/UABE)
 
