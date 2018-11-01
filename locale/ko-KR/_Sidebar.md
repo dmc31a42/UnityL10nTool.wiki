@@ -1,3 +1,7 @@
+| [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/dmc31a42/UnityL10nTool/wiki/Home) | [![ko-KR](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/kr.png)](https://github.com/dmc31a42/UnityL10nTool/wiki/Home-ko-KR) |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+*   *   *
+
 * 홈
 ## 사용자용(번역가)
 * 주 화면
