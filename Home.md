@@ -4,6 +4,7 @@ Unity Localization Tool(Abbr. UnityL10nTool, ULT) is free, open-source program d
 UnityL10nTool make it easy for translater who does not know about programming but want to translate unity engine based game personally to publish patcher.
 
 Also, It would be helpful for programmer to programming whois own patcher using Unity Assets Bundle Extractor.(Abbr. UABE; https://github.com/DerPopo/UABE)
+한국어 버전은 <Home_kr>을 참고하여 주세요
 
 # Quick start
 1. Download program from https://github.com/dmc31a42/UnityL10nTool/releases and extract at a folder.
