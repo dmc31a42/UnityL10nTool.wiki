@@ -20,25 +20,27 @@
 이 조건은 패처에서 패치할 폴더를 수동으로 선택할 때에도 적용됩니다.
 5. 게임에 있는 에셋들을 불러온 후 주 화면이 나타납니다.
 6. 'Save' 버튼을 클릭하면 프로젝트 목록 화면에서 이 프로젝트가 나타납니다.
-7. Click 'Build', then empty patcher will be built in '.\Projects\(Game Name)\Build\' folder which does not patch anything.
-8. See details about each 'Font Asset', 'Text Asset', 'Online Resources', 'Updater', 'Project Setting' descrived below.
+7. 'Build' 버튼을 누르면 아무것도 하지 않는 빈 패처가 '.\Projects\(Game Name)\build\' 폴더에 생성됩니다.
+8. 우측 또는 아래에 기술된 '폰트 에셋', '텍스트 에셋', '온라인 리소스', '업데이터', '프로젝트 설정' 등을 참고하세요.
 
-# Contents
-- Project page
-  : Interface description.
-- Font Asset
-  : Plugins which change fonts(unity default font, third-party font asset) if included font does not support translated language. 
+# 본론
+- 주 화면
+  : 주 화면의 인터페이스(UI)에 대한 설명.
+- 폰트 에셋
+  : 번역된 언어를 출력하지 못하는 유니티 기본 폰트나 서드파티 폰트 에셋을 바꿔주는 플러그인들이 있습니다.
   - TMPFontAsset
-- Text Asset
+- 텍스트 에셋
+  : 게임에서 텍스트를 추출하고 이를 번역 작업을 위해 다른 형태로 파일에 추출하고, 번역된 파일을 불러오고 이를 게임에 적용하는 플러그인들이 있습니다.
   : Plugins which extract texts from the game as specified form and export these into files as form user want for translate works, and import translated file into specified form and apply to the game. Sub-contents descrive how to use each plugins.
   - Json
   - Parser
   - GetText(.po)
-- Online Resources
-  : Download resources from web. it is almost used for downloading lastest translated texts.
-- Updater
+- 온라인 리소스
+  : 웹에서 다운받을 리소스를 설정합니다. 대부분 번역된 최신 텍스트 파일을 받아오기 위해 사용합니다.
+- 업데이터
+  : 게임이 업데이트 되어서 폰트 엔진이나 폰트 또는 텍스트 에셋의 경로가 변경되었을 때, 그래서 패처가 업데이트 되어야할 때, 최신 페처를 온라인에서 다운받는 것을 쉽게 설정할 수 있습니다.
   : If the game updated, and font engine or direction of font and text asset is changed, so patcher should be updated, then make it easy for user to download lastest patcher from web.
-- Project Setting
-  : Almost build setting is descrived.
-- Patcher
-  : Description about how patcher work, how interface show.
+- 프로젝트 설정
+  : 대부분 빌드에 관한 설정들이 있습니다.
+- 패처
+  : 패처가 어떻게 작동하고, 인터페이스가 어떤지 설명되어있습니다.
