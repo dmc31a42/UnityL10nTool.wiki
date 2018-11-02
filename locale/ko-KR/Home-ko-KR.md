@@ -39,7 +39,6 @@
   : 웹에서 다운받을 리소스를 설정합니다. 대부분 번역된 최신 텍스트 파일을 받아오기 위해 사용합니다.
 - 업데이터
   : 게임이 업데이트 되어서 폰트 엔진이나 폰트 또는 텍스트 에셋의 경로가 변경되었을 때, 그래서 패처가 업데이트 되어야할 때, 최신 페처를 온라인에서 다운받는 것을 쉽게 설정할 수 있습니다.
-  : If the game updated, and font engine or direction of font and text asset is changed, so patcher should be updated, then make it easy for user to download lastest patcher from web.
 - 프로젝트 설정
   : 대부분 빌드에 관한 설정들이 있습니다.
 - 패처
