@@ -4,17 +4,17 @@
 
 * [홈](https://github.com/dmc31a42/UnityL10nTool/wiki/Home-ko-KR)
 ## 사용자용(번역가)
-* 주 화면
-* 폰트 에셋
+* [주 화면](https://github.com/dmc31a42/UnityL10nTool/wiki/Main-Page-ko-KR)
+* [폰트 에셋](https://github.com/dmc31a42/UnityL10nTool/wiki/Font-Asset-ko-KR)
   * TMPFontAsset
-* 텍스트 에셋
+* [텍스트 에셋](https://github.com/dmc31a42/UnityL10nTool/wiki/Text-Asset-ko-KR)
   * Json
   * Parser
   * GetText(.po)
-* 온라인 리소스
-* 업데이터
-* 프로젝트 설정
-* 패처
+* [온라인 리소스](https://github.com/dmc31a42/UnityL10nTool/wiki/Online-Resources-ko-KR)
+* [업데이터](https://github.com/dmc31a42/UnityL10nTool/wiki/Updater-ko-KR)
+* [프로젝트 설정](https://github.com/dmc31a42/UnityL10nTool/wiki/Project-Settings-ko-KR)
+* [패처](https://github.com/dmc31a42/UnityL10nTool/wiki/Patcher-ko-KR)
 ## 개발자용
 * 컴파일 하는 법
 * 플러그인 제작법
