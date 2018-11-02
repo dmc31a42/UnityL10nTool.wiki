@@ -8,7 +8,7 @@
 # 빠른 시작
 1. https://github.com/dmc31a42/UnityL10nTool/releases 에서 압축 파일을 받아 압축을 풉니다.
 2. 'UnityL10nTool.exe'을 실행합니다.
-3. 'Windows Defender SmartScreen' 창이 뜬다면 ** 본인의 선택하에** '추가 정보'와 '실행'을 클릭합니다.
+3. 'Windows Defender SmartScreen' 창이 뜬다면 **본인의 선택하에** '추가 정보'와 '실행'을 클릭합니다.
 실행 파일에 서명이 되어있지 않고, 사용자가 적어 분석이 되지 않았기 때문에 우선 차단을 하는 것입니다.
 4. 프로젝트 선택 창 오른쪽 상단의 'New' 버튼을 클릭하고 유니티 엔진으로 만든 게임의 폴더를 선택합니다.
 예시로, 'Runner Duck'사의 'Bomber Crew'라는 게임의 실행파일 BomberCrew.exe이 있는 폴더는 "C:\Program Files (x86)\Steam\steamapps\common\BomberCrew" 이고, 'BomberCrew_Data' 폴더의 경로는 "C:\Program Files (x86)\Steam\steamapps\common\BomberCrew\BomberCrew_Data" 일 때 어떠한 폴더를 선택해도 됩니다.
