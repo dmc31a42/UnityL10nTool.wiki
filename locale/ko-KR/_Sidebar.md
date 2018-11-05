@@ -6,11 +6,11 @@
 ## 사용자용(번역가)
 * [주 화면](https://github.com/dmc31a42/UnityL10nTool/wiki/Main-Page-ko-KR)
 * [폰트 에셋](https://github.com/dmc31a42/UnityL10nTool/wiki/Font-Asset-ko-KR)
-  * TMPFontAsset
+  * [TMPFontAsset](https://github.com/dmc31a42/UnityL10nTool/wiki/Font-Asset-TMPFontAsset-ko-KR)
 * [텍스트 에셋](https://github.com/dmc31a42/UnityL10nTool/wiki/Text-Asset-ko-KR)
-  * Json
-  * Parser
-  * GetText(.po)
+  * [Json](https://github.com/dmc31a42/UnityL10nTool/wiki/Text-Asset-Json-ko-KR)
+  * [RegExp](https://github.com/dmc31a42/UnityL10nTool/wiki/Text-Asset-RegExp-ko-KR)
+  * [GetText(.po)](https://github.com/dmc31a42/UnityL10nTool/wiki/Text-Asset-GetText-ko-KR)
 * [온라인 리소스](https://github.com/dmc31a42/UnityL10nTool/wiki/Online-Resources-ko-KR)
 * [업데이터](https://github.com/dmc31a42/UnityL10nTool/wiki/Updater-ko-KR)
 * [프로젝트 설정](https://github.com/dmc31a42/UnityL10nTool/wiki/Project-Settings-ko-KR)
