@@ -5,7 +5,7 @@
 플러그인 탭에는 UnityL10nTool에서 불러온 폰트 플러그인들이 모두 표시되며 각 플러그인에서 인식한 asset의 설정은 개별 탭에서 진행할 수 있습니다. 현재까지 개발된 또는 개발 예정인 폰트 플러그인은 아래와 같고, 각 플러그인의 사용법은 해당 문서를 참고하시면 됩니다.
 * [TMPFontAsset](https://github.com/dmc31a42/UnityL10nTool/wiki/Font-Asset-TMPFontAsset-ko-KR)
 * [NGUIFontAsset](https://github.com/dmc31a42/UnityL10nTool/wiki/Font-Asset-NGUIFontAsset-ko-KR)
-* ~~UnityDefaultFontAsset~~
+* [UnityDefaultFont](https://github.com/dmc31a42/UnityL10nTool/wiki/Font-Asset-UnityDefaultFont-ko-KR)
 * ~~TK2dFontAsset~~
 
 
@@ -20,4 +20,16 @@ asset를 구분할 수 있게 Assets 파일의 이름, asset의 이름, Containe
 
 3. Asset 속성(설정)
 
+Asset 속성에는 asset 목록에서 선택한 asset의 id, assets 파일의 이름, asset의 이름, container path가 표시되고, 패처에서 해당 에셋을 찾을 때 assets 파일 이름, asset의 이름으로 찾을 것인지, container path로 찾을 것인지 선택하는 'use container path' 옵션과 각 탭에 해당하는 플러그인에서 제공해주는 옵션들이 나타납니다.
+
+같은 assets 파일에 동일한 이름을 가진 asset이름이 존재하는 경우 container path로만 구분할 수 있는 경우가 있습니다. 이 때 유용한 옵션이 'use container path'입니다.
+
+
+
 4. 저장된 asset 목록
+
+Asset 목록창에서 변경할 에셋을 선택하고 asset 속성 화면에서 선택한 asset에 적용할 수 있는 옵션을 선택한 후 'Add'를 누른 에셋들의 목록입니다. 여기서 에셋을 선택하고 'Edit'를 클릭할 경우 asset 속성 창에 해당 에셋이 표시되며 편집 후 'Add' 버튼을 누르면 됩니다. (사실 구현에 버그가 있어서 인식된 asset 목록에 동일한 에셋을 클릭해도 되고, 이 상태에서 수정을 하고 'Add' 버튼을 누르지 않아도 설정한 정보가 사라지지 않습니다.)
+
+
+저장된 asset 목록에서 asset을 선택하고 'Delete'를 클릭하면 저장된 asset 목록에서 해당 에셋이 사라집니다.
+저장된 asset 목록에 있는 에셋들의 설정만 'Save' 버튼을 눌렀을 떄 저장되고, 패처에서도 본 목록에 있는 에셋만 패치를 하게 됩니다.
