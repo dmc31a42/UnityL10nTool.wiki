@@ -3,7 +3,7 @@
 
 유니티 우리말화 도구는 프로그래밍을 모르지만 유니티 엔진으로 만들어진 게임을 개인적으로 번역하여 패처를 배포하고자 하는 번역가를 위해 만들어졌습니다.
 
-또한, Unity Assets Bundle Extractor(줄여서 UABE; https://github.com/DerPopo/UABE)로 자신만의 패치를 만드려는 프로그래머에게도 도움이 될 것입니다.
+또한, Unity Assets Bundle Extractor(줄여서 UABE; https://github.com/DerPopo/UABE )로 자신만의 패치를 만드려는 프로그래머에게도 도움이 될 것입니다.
 
 # 빠른 시작
 1. https://github.com/dmc31a42/UnityL10nTool/releases 에서 압축 파일을 받아 압축을 풉니다.
