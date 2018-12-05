@@ -7,6 +7,8 @@
 * [주 화면](https://github.com/dmc31a42/UnityL10nTool/wiki/Main-Page-ko-KR)
 * [폰트 에셋](https://github.com/dmc31a42/UnityL10nTool/wiki/Font-Asset-ko-KR)
   * [TMPFontAsset](https://github.com/dmc31a42/UnityL10nTool/wiki/Font-Asset-TMPFontAsset-ko-KR)
+  * [NGUIFontAsset](https://github.com/dmc31a42/UnityL10nTool/wiki/Font-Asset-NGUIFontAsset-ko-KR)
+  * [UnityDefaultFont](https://github.com/dmc31a42/UnityL10nTool/wiki/Font-Asset-UnityDefaultFont-ko-KR)
 * [텍스트 에셋](https://github.com/dmc31a42/UnityL10nTool/wiki/Text-Asset-ko-KR)
   * [Json](https://github.com/dmc31a42/UnityL10nTool/wiki/Text-Asset-Json-ko-KR)
   * [RegExp](https://github.com/dmc31a42/UnityL10nTool/wiki/Text-Asset-RegExp-ko-KR)
