@@ -1,4 +1,5 @@
 # Font Asset
+![Font Asset Page](https://raw.githubusercontent.com/wiki/dmc31a42/UnityL10nTool/images/Font-Asset-Page.png)
 폰트 에셋 탭에서는 폰트 플러그인에서 인식한 폰트 asset들을 플러그인별로 보고, 수정하고자 하는 폰트 asset을 플러그인 별로 설정할 수 있는 탭입니다.
 
 ## 플러그인 탭
