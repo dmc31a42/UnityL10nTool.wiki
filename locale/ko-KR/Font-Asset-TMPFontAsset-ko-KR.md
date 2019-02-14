@@ -24,7 +24,7 @@ Text Mesh Pro 폰트 엔진은 게임 내에서 정적으로 사용하는 폰트
 ### 1. 유니티 엔진 2018.2으로 TextMesh Pro 폰트 에셋이 포함된 게임 빌드
 1. 새 프로젝트를 하나 만듧니다.
 
-![Create new unity project](https://raw.githubusercontent.com/wiki/dmc31a42/UnityL10nTool/images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.1-Create-Project.png)
+![Create new unity project](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.1-Create-Project.png)
 
 2. 폰트 파일과 글자 셋을 프로젝트로 임포트합니다.
 
