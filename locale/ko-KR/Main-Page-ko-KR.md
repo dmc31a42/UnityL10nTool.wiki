@@ -2,7 +2,7 @@
 프로그램에 어떤 화면에 어떤 기능들이 있는지 소개하는 페이지입니다.
 
 # 프로젝트 선택 화면
-![Open project](/images/Main-Open-Project.png)
+![Open project](images/Main-Open-Project.png)
 
 프로그램을 처음 실행하면 어떤 게임을 수정할 것 인지 선택하는 화면이 나옵니다. 게임 내 app.info 또는 globalgamemamagers assets에 있는 게임 이름과 제작사의 이름, 그리고 수정하고자 하는 게임의 경로가 각 게임마다 표시되어 있습니다. 새로운 게임을 수정하고자 한다면 'New' 버튼을 클릭하고 해당하는 게임의 폴더(실행 파일이 있는 폴더, globalgamemanagers가 있는 _Data 폴더 아무 것이나)를 선택하면 다음 창으로 넘어가게 됩니다. 만약 선택한 폴더가 유니티 엔진으로 만든 게임이 아니면 오류 창을 띄우게 됩니다.
 
