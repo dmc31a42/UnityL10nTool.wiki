@@ -10,3 +10,72 @@ Text Mesh Pro 폰트 엔진은 게임 내에서 정적으로 사용하는 폰트
 이 플러그인에서 지원하는 폰트는 다음과 같습니다.
 * 나눔바른고딕: KS1001에 기술된 2350개 글자.
 * NotoSansCJKkr_Regular SDF: KS1001에 기술된 2350개 글자.
+
+## 폰트 수동으로 추가하기
+폰트를 자동으로 생성하는 도구를 추가하기 전에 폰트를 수동으로 추가할 수 있는 임시 방법입니다.
+* 유니티 엔진 2018.2 버전
+* 'Unity AssetBundle Extractor [2.2beta4](https://github.com/DerPopo/UABE/releases/tag/2.2beta4)' 및 버그 픽스 [2.2beta4_hotfix1](https://github.com/DerPopo/UABE/issues/223)
+    * 2.2beta4를 다운받고 압축을 푼 후 '버그 픽스' 링크에서 찾을 수 있는 압축 파일을 풀면 나오는 실행 파일(exe)을 32bit/64bit에 맞게 덮어씌우면 됩니다.
+* 추가하고자 하는 폰트의 *.otf(지원여부 불확실) 또는 *.ttf (예제에서는 NanumBarunGothic.ttf 사용); 폰트
+* 추가하고자 하는 모든 글자를 UTF-8로 저장한 텍스트 파일; 글자 셋
+    * [KS1001](https://raw.githubusercontent.com/wiki/dmc31a42/UnityL10nTool/files/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/KS1001.txt) (오른쪽 클릭하여 다른 이름으로 저장)
+
+이 필요합니다.
+### 1. 유니티 엔진 2018.2으로 TextMesh Pro 폰트 에셋이 포함된 게임 빌드
+1. 새 프로젝트를 하나 만듧니다.
+
+![Create new unity project](https://raw.githubusercontent.com/wiki/dmc31a42/UnityL10nTool/images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/)
+
+2. 폰트 파일과 글자 셋을 프로젝트로 임포트합니다.
+
+![Drag and drop font file and charactor set file from explorer to unity editor(Project->Assets tab).](https://raw.githubusercontent.com/wiki/dmc31a42/UnityL10nTool/images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.2-FontTTF-CharactorsFile-Import.png)
+
+3. 유니티 에디터에서 Asset Store 창에 'TextMesh Pro'를 검색하면 동일한 이름의 에셋이 하나 표시됩니다. 이를 클릭해서 해당 에셋 항목으로 갑니다.
+
+![In 'Asset Store', search 'TextMesh Pro' and will be show as same name. click it.](https://raw.githubusercontent.com/wiki/dmc31a42/UnityL10nTool/images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.3-AssetStore-TextMeshPro.png)
+
+4. 해당 에셋 항목에서 다운로드를 클릭하여 해당 에셋을 다운받습니다.
+
+![Click 'Download' button of 'TextMesh Pro' asset](https://raw.githubusercontent.com/wiki/dmc31a42/UnityL10nTool/images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.4-AssetStore-TextMeshPro-Download.png)
+
+5. 다운이 완료되었으면 Window->TextMesh Pro->Import TMP Essential Resources에 들어가서 Import Unity Package 창에서 Import를 클릭하여 본 프로젝트에 TextMesh Pro를 임포트한다.
+
+(만약 폰트 에셋의 생성 또는 빌드에 실패할 경우 프로젝트에 있는 'TestMesh Pro' 폴더를 삭제하고 위의 작업을 다시한 후 Window->TextMesh Pro->Project Files GUID Remapping Tool에 들어가서 Scan Project Files->Save Modified Project Files를 클릭하고 작업중인 Scene과 Project를 저장한 후 유니티 에디터를 껐다가 다시 실행한다.)
+
+![Go 'Window->TextMesh Pro->Import TMP Essential Resources' and click 'Import' button at 'Import Unity Package' window. If creating font asset or build game failed, go 'Window->TextMesh Pro->Project Files GUID Remapping Tool' and click 'Scan Project Files->Save Modified Project Files' after remove 'TextMesh Pro' asset folder.](https://raw.githubusercontent.com/wiki/dmc31a42/UnityL10nTool/images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.5-TextMeshPro-Import-Essentials.png)
+
+6. 임포트를 완료한 후 'Window->TextMesh Pro->Font Asset Creator'로 간다.
+
+![Go 'Window->TextMesh Pro->Font Asset Creator'](https://raw.githubusercontent.com/wiki/dmc31a42/UnityL10nTool/images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.6-TextMeshPro-Menu-FontAssetCreator.png)
+
+7. 'Font Creator' 창이 나타나면 'Font Source' 오른쪽의 동그란 원모양의 버튼을 클릭하고 위에서 추가한 폰트를 선택합니다.
+
+![In 'Font Creator' window, click circle button next to 'Font Source' and select previous imported font.](https://raw.githubusercontent.com/wiki/dmc31a42/UnityL10nTool/images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.7-FontAssetCreator-Font-Source.png)
+
+8. Atlas Resolution은 4096x4096을 선택합니다. 해상도가 높을 수록 글자 각각의 선명도는 증가하지만 용량이 기하급수적으로 증가합니다. KS1001에 기술된 2350자를 모두 포함하면서 볼만한 글자가 되려면 4096x4096 크기 정도는 되어야 할 것 같습니다. 해상도를 낮춰도 괜찮다면 원하는 해상도를 선택합니다.
+
+![select 4096 and 4096 in combobox next to Atlas Resolution](https://raw.githubusercontent.com/wiki/dmc31a42/UnityL10nTool/images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.8-FontAssetCreator-Atlas-Resolution.png)
+
+9. 글자 셋은 'Characters from File'을 선택합니다. 그러면 바로 아래에 'Character File'을 선택하는 항목이 생깁니다.
+
+![select 'Characters from File' in combobox next to 'Character Set'](https://raw.githubusercontent.com/wiki/dmc31a42/UnityL10nTool/images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.9-FontAssetCreator-CharacterSet.png)
+
+10. 글자 셋 파일 옆의 동그란 원을 클릭한 후 위에서 추가한 글자 셋 파일을 선택합니다. 예제에서는 KS1001.txt 파일을 임포트했고 KS1001로 표시되는 것을 선택했습니다.
+
+![click circle button next to 'Charactor File' and select 'KS1001' previous imported.](https://raw.githubusercontent.com/wiki/dmc31a42/UnityL10nTool/images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.10-FontAssetCreator-CharacterFile.png)
+
+11. 'Get Kerning Pairs?'를 체크합니다. 위의 설정을 확인해보고 'Generate Font Atlas' 버튼을 클릭합니다. 여기서 버튼이 활성화 되지 않는다면 TextMesh Pro Essential Import를 했는지 확인합니다.
+    * Font Source: NanumGothic
+    * Atlas Resolution: 4096 x 4096
+    * Character Set: Characters from File
+    * Character File: KS1001
+    * Get Kerning Pairs?: checked
+
+![Check above settings. Then, click 'Generate Font Atlas' button](https://raw.githubusercontent.com/wiki/dmc31a42/UnityL10nTool/images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.11-FontAssetCreator-Generate.png)
+
+12. 4096 x 4096 해상도로 폰트 에셋을 생성하면 시간이 매우 오래오래 걸립니다. 폰트 에셋 생성이 완료되면 오른쪽 검은 공간에 렌더링된 글자가 나타나고 'Save', 'Save As...' 버튼이 활성화됩니다. 'Save' 버튼을 클릭합니다. 폰트 에셋 이름은 기본으로 두고 저장을 합니다.
+
+![If creating font asset, rendered charactors will be show in left black space and 'Save' and 'Save As...' button is enabled.](https://raw.githubusercontent.com/wiki/dmc31a42/UnityL10nTool/images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.12a-FontAssetCreator-Save.png)
+
+![let font asset name as default, and click save button](https://raw.githubusercontent.com/wiki/dmc31a42/UnityL10nTool/images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.12b-FontAssetCreator-Save2.png)
+
