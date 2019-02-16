@@ -77,5 +77,32 @@ Text Mesh Pro 폰트 엔진은 게임 내에서 정적으로 사용하는 폰트
 
 ![If creating font asset, rendered charactors will be show in left black space and 'Save' and 'Save As...' button is enabled.](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.12a-FontAssetCreator-Save.png)
 
+저장을 했으면 'Font Creator' 창을 끕니다.
+
 ![let font asset name as default, and click save button](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.12b-FontAssetCreator-Save2.png)
 
+13. 'Hierarchy->Create->3D Object->TextMeshPro - Text'로 텍스트 개체를 만듧니다.
+
+![Click 'Create->3D Object->TextMeshPro - Text' in Hierarchy](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.13-TextMeshPro-CreateText.png)
+
+14. 만들어진 TextMeshPro 개체를 클릭한 후 Inspector 탭에서 'Text Mesh Pro (Script)->FONT SETTINGS->Font Asset' 오른쪽의 동그라미 버튼을 클릭하여 위에서 생성한 폰트를 클릭합니다. 그리고 'TEXT INPUT BOX'에 Sam과 ple 사이에 '테스트'를 입력하여 한글이 잘 나오는지 확인합니다.
+
+![Click 'TextMeshPro' object in 'Hierarchy' tab, click 'Inspector' tab, and click 'Text Mesh Pro (Script)->FONT SETTINGS->Font Asset' circle button. Select the font created above. input '테스트' between 'sam' and 'ple' in 'TEXT INPUT BOX'.](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.14-TextMeshPro-Edit-Text.png)
+
+15. 'File->Save Scene'으로 작업중인 Scene을 저장하고, 'File->Save Project'로 프로젝트를 저장하고, 'File->Build And Run'으로 프로젝트를 빌드합니다.
+
+![Click 'File->Save Scene', 'File->Save Project', and 'File->Build And Run'.](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.15-Save-All-And-Build.png)
+
+Project 폴더 내에서 Build 폴더를 생성하고 Build 폴더를 선택한 후 '폴더 선택' 버튼을 클릭합니다.
+
+![Click 'New Folder', rename 'New Folder' to 'Build', click 'Build' folder previous created, and click 'Select Folder' button.](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.15b-Build-And-Run-Select-Build-Folder.png)
+
+16. 게임 실행 창이 나타나면 'Play!' 버튼을 클릭합니다.
+
+![Click 'Play!' button in '(Project Name) Configuration' window](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.16a-Run.png)
+
+테스트란 글자가 잘 표시되는지 확인하고 게임을 종료합니다.
+
+![Maybe show 'Sam테스트\nple text' in '(Project Name)' window](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.16b-Run-Result.png)
+
+### 만든 게임에서 폰트 에셋 추출하여 TMPFontPlugin용으로 변환하기
