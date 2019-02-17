@@ -105,4 +105,58 @@ Project 폴더 내에서 Build 폴더를 생성하고 Build 폴더를 선택한 
 
 ![Maybe show 'Sam테스트\nple text' in '(Project Name)' window](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.16b-Run-Result.png)
 
-### 만든 게임에서 폰트 에셋 추출하여 TMPFontPlugin용으로 변환하기
+### 2. 만든 게임에서 폰트 에셋 추출하여 TMPFontPlugin용으로 변환하기
+
+1. Unity Assets Bundle Extractor 2.2 beta4 + hotfix1로 위에서 빌드한 게임의 sharedassets0.assets를 열고 위에서 생성한 폰트 이름으로 된 '(Font name) SDF Material', '(Font name) SDF Atlas', 'MonoBehaviour (Font name) SDF' 세 에셋을 'UABE json dump (cam be imported)' 형태로 'Export Dump'를 클릭합니다. (UABE의 자세한 사용법은 https://blog.nakwonelec.com/2018/03/26/unity-asset-bundle-extractor-%EC%82%AC%EC%9A%A9%EB%B2%95/ 을 참조)
+
+![Click '(Font name) SDF Material', '(Font name) SDF Atlas', and 'MonoBehaviour (Font name) SDF' and click 'Export Dump'. In 'Select a dump type' window, Select 'UABE json dump (can be imported)' and click OK](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/2.2-Export-Dump.png)
+
+2. 저장할 폴더는 위에서 빌드한 게임의 _Data 폴더(기본값)인 채로 그래도 '폴더 선택'을 클릭합니다.
+
+![Click 'Select Folder'](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/2.3-Export-Dump-Select-Folder.png)
+
+3. 'Get script information'('Dump export') 창이 뜨면 '예'를 클릭합니다.
+
+![Click 'Yes' in 'Get script information'(or 'Dump export') window](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/2.4-Export-Dump-Get-Script.png)
+
+4. 'Managed' 폴더 안에 있는 모든 *.dll 파일을 선택한 후 '열기'를 클릭합니다.
+
+![Open Managed folder in (Game name)_Data folder and select all *.dll files. Click 'Open'](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/2.5-Export-Dump-Select-All-Open.png)
+
+5. '(Game name)_Data' 폴더안에 위에서 'Export dump' 한 Material, Atlas, MonoBehaviour가 있는지 확인하고, MonoBehaviour를 텍스트 편집기로 엽니다.(Notepad++을 추천합니다. 메모장으로 편집하면 파일이 깨질 수 있습니다.)
+
+![Check 3 assets exported above. Open MonoBehaviour by notepad++](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/2.6-Check-3-Assets-Open-Mono-Notepad.png)
+
+6. 이 json 파일에서 '0 TMPro.FaceInfo m_fontInfo', '0 Array m_glyphInfoList', '0 TMPro.KerningTable m_kerningInfo', '0 float normalStyle', '0 float normalSpacingOffset', '0 float boldStyle', '0 float boldSpacing', '1 UInt8 italicStyle', '1 UInt8 tabSize' 항목을 남겨두고 나머지 항목은 지웁니다. 아래의 사진들은 필요없는 부분을 지우는 방법을 차근차근 보여주고 있습니다.
+
+    1. ![Remove key-value before '0 TMPro.FaceInfo m_fontInfo'](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/2.7.1a-Remove-Before-m_fontInfo.png)
+![After Removing key-value before '0 TMPro.FaceInfo m_fontInfo'](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/2.7.1b-Remove-Before-m_fontInfo2.png)
+
+    2. ![Remove key-value '0 PPtr<$Texture2D> atlas'](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/2.7.2a-Remove-atlas.png)
+![After removing key-value '0 PPtr<$Texture2D> atlas'](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/2.7.2b-Remove-atlas2.png)
+
+    3. ![Remove key-value from '0 TMPro.KerningPair m_kerningPair'](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/2.7.3a-Remove-Between-m_kerningPair-fontWeights.png)
+![Remove key-value until '0 Array fontWeights'](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/2.7.3b-Remove-Between-m_kerningPair-fontWeights.png)
+![After removing key-value between '0 TMPro.KerningPair m_kerningPair' and '0 Array fontWeights'](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/2.7.3c-Remove-Between-m_kerningPair-fontWeights.png)
+
+7. '0 TMPro.FaceInfo m_fontInfo' 키 안에 있는 '1 string Name' 키-값을 지웁니다.
+
+![Remove key-value '1 string Name' in '0 TMPro.FaceInfo m_fontInfo'](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/2.8a-Remove-m_fontInfo-Name.png)
+
+![After removing key-value '1 string Name' in '0 TMPro.FaceInfo m_fontInfo'](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/2.8b-Remove-m_fontInfo-Name.png)
+
+8. 최종 결과물을 확인하고 저장한 후 수정한 json파일의 이름을 '(Font name).Mono.json'으로 변경합니다. ('0 Array m_glyphInfoList'와 '0 TMPro.KerningTable m_kerningInfo'는 자식 항목이 많아서 +/- 기능으로 숨겼습니다.)
+
+![Result of modified *.Mono.json file](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/2.9-Mono-json-result.png)
+
+9. 위에서 빌드한 게임의 'sharedassets0.assets.resS' 파일을 복사하여 '(Font name).assets.resS'와 같이 이름을 변경합니다. '(Font name).Mono.json' 파일과 '(Font name).assets.resS' 파일을 복사하여 'UnityL10nToolRelease/Plugins/FontPlugins/TMPFontAsset' 폴더에 붙여넣습니다. 그리고 같은 폴더 내에 다른 폰트의 *.Font.json 파일을 복사하여 '(Font name).Font.json'으로 이름을 변경합니다.
+
+![There are '(Font name).Mono.json' from modified MonoBehaviour json file, '(Font name).assets.resS' from 'sharedassets0.assets.resS', and '(Font name).Font.json' from other .Font.json file.](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/2.10-3-TMPFontAssets.png)
+
+10. 복사한 .Font.json 파일과 빌드한 게임_Data 폴더에 있는 Texture2D.json 파일을 엽니다. 'FontFamilyName' 은 UnityL10nTool에 표시되고자 하는 이름으로 설정하시고, 'm_Width', 'm_Height', 'm_CompleteImageSize'은 Texture2D.json 파일에 있는 동일한 항목의 값으로 수정하시면 됩니다.
+
+![Set 'FontFamilyName' as you wish. Modify 'm_Width', 'm_Height', 'm_CompleteImageSize' as same as Texture2D](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/2.11-Modify-Font-json.png)
+
+11. 모두 저장하고 UnityL10nTool에서 정상적으로 보이는지 확인합니다.
+
+![Check the font added. there is 'My Font'.](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/2.11-Modify-Font-json.png)
