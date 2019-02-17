@@ -16,6 +16,7 @@ Text Mesh Pro 폰트 엔진은 게임 내에서 정적으로 사용하는 폰트
 * 유니티 엔진 2018.2 버전
 * 'Unity AssetBundle Extractor [2.2beta4](https://github.com/DerPopo/UABE/releases/tag/2.2beta4)' 및 버그 픽스 [2.2beta4_hotfix1](https://github.com/DerPopo/UABE/issues/223)
     * 2.2beta4를 다운받고 압축을 푼 후 '버그 픽스' 링크에서 찾을 수 있는 압축 파일을 풀면 나오는 실행 파일(exe)을 32bit/64bit에 맞게 덮어씌우면 됩니다.
+    * 2.2stable 부터 UABE exported json 형식이 달라져서 호환이 되지 않습니다. 조만간 변경할 예정입니다.
 * 추가하고자 하는 폰트의 *.otf(지원여부 불확실) 또는 *.ttf (예제에서는 NanumBarunGothic.ttf 사용); 폰트
 * 추가하고자 하는 모든 글자를 UTF-8로 저장한 텍스트 파일; 글자 셋
     * [KS1001](files/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/KS1001.txt) (오른쪽 클릭하여 다른 이름으로 저장)
