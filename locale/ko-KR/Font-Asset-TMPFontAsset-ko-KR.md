@@ -159,4 +159,4 @@ Project 폴더 내에서 Build 폴더를 생성하고 Build 폴더를 선택한 
 
 11. 모두 저장하고 UnityL10nTool에서 정상적으로 보이는지 확인합니다.
 
-![Check the font added. there is 'My Font'.](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/2.11-Modify-Font-json.png)
+![Check the font added. there is 'My Font'.](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/2.12-Check-font-added.png)
