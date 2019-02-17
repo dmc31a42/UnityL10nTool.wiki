@@ -13,6 +13,7 @@ Text Mesh Pro 폰트 엔진은 게임 내에서 정적으로 사용하는 폰트
 
 ## 폰트 수동으로 추가하기
 폰트를 자동으로 생성하는 도구를 추가하기 전에 폰트를 수동으로 추가할 수 있는 임시 방법입니다.
+* UnityL10nTool v0.1.12 이상(당연히 있어야겠지요?)
 * 유니티 엔진 2018.2 버전
 * 'Unity AssetBundle Extractor [2.2beta4](https://github.com/DerPopo/UABE/releases/tag/2.2beta4)' 및 버그 픽스 [2.2beta4_hotfix1](https://github.com/DerPopo/UABE/issues/223)
     * 2.2beta4를 다운받고 압축을 푼 후 '버그 픽스' 링크에서 찾을 수 있는 압축 파일을 풀면 나오는 실행 파일(exe)을 32bit/64bit에 맞게 덮어씌우면 됩니다.
