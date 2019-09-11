@@ -16,6 +16,12 @@ NGUI: Next-Gen UI 폰트 엔진은 UIFont 폰트 에셋을 globalgamemanagers as
 * 유니티 엔진 5.4.6f3 버전
 
 이 필요합니다.
+
+### 영상으로 따라하기
+[https://www.twitch.tv/videos/479993737](https://www.twitch.tv/videos/479993737)
+
+## 아래의 내용은 작성중입니다.
+
 ### 1. BMFont에서 Bitmap 폰트 생성하기
 1. 폰트에 추가할 글자들이 담긴 UTF-8 텍스트 파일을 하나 준비합니다. 보통 KS1001에 담긴 한글 2350자를 포함하고, 추가로 필요한 글자를 하나의 파일에 담아 준비합니다.
 
