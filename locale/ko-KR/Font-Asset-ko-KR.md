@@ -3,6 +3,7 @@
 
 폰트 에셋 탭에서는 폰트 플러그인에서 인식한 폰트 asset들을 플러그인별로 보고, 수정하고자 하는 폰트 asset을 플러그인 별로 설정할 수 있는 탭입니다.
 
+
 ## 플러그인 탭
 ![Font Asset Plugin Tab](https://raw.githubusercontent.com/wiki/dmc31a42/UnityL10nTool/images/Font-Asset-Plugin-Tab.png)
 
@@ -13,7 +14,6 @@
 * ~~TK2dFontAsset~~
 
 
-
 ## 인식된 asset 목록
 ![Font Asset Detected Asset List](https://raw.githubusercontent.com/wiki/dmc31a42/UnityL10nTool/images/Font-Asset-Detected-Asset-List.png)
 
@@ -22,6 +22,7 @@
 asset를 구분할 수 있게 Assets 파일의 이름, asset의 이름, Container Path가 표시되며, 만약 Container Path도 없고 asset의 이름도 없는 경우 Id를 통해 구분할 수 있게 됩니다.
 
 표시된 asset을 수정하려면 그 에셋을 Data Grid에서 선택하면 파란색으로 활성화 됩니다. 만약 클릭하여도 파란색으로 활성화되지 않는다면 한 번 더 클릭해보시기 바랍니다.(버그임. 수정예정) 제대로 선택됬다면 아래에 설명할 Asset 속성 화면에서 해당 에셋의 정보와 설정할 수 있는 항목이 표시됩니다.
+
 
 ## Asset 속성(설정)
 ![Font Asset Asset Properties](https://raw.githubusercontent.com/wiki/dmc31a42/UnityL10nTool/images/Font-Asset-Asset-Properties.png)
@@ -38,3 +39,20 @@ Asset 목록창에서 변경할 에셋을 선택하고 asset 속성 화면에서
 
 저장된 asset 목록에서 asset을 선택하고 'Delete'를 클릭하면 저장된 asset 목록에서 해당 에셋이 사라집니다.
 저장된 asset 목록에 있는 에셋들의 설정만 'Save' 버튼을 눌렀을 떄 저장되고, 패처에서도 본 목록에 있는 에셋만 패치를 하게 됩니다.
+
+## 플러그인 별 폰트 생성시 공통 준비물
+* UnityL10nTool v0.1.22 이상(당연히 있어야겠지요?)
+* 유니티 엔진(플러그인 별로 요구하는 버전이 다름)
+* 'Unity AssetBundle Extractor [2.2beta4](https://github.com/DerPopo/UABE/releases/tag/2.2beta4)' 및 버그 픽스 [2.2beta4_hotfix1](https://github.com/DerPopo/UABE/issues/223)
+    * 2.2beta4를 다운받고 압축을 푼 후 '버그 픽스' 링크에서 찾을 수 있는 압축 파일을 풀면 나오는 실행 파일(exe)을 32bit/64bit에 맞게 덮어씌우면 됩니다.
+    * 2.2stable 부터 UABE exported json 형식이 달라져서 호환이 되지 않습니다. 조만간 변경할 예정입니다.
+* 추가하고자 하는 폰트의 *.otf(지원여부 불확실) 또는 *.ttf (예제에서는 NanumBarunGothic.ttf 사용); 폰트
+    * TMPFont, UnityDefault 플러그인은 원본이 필요하고, NGUI는 윈도우에 설치를 해야합니다.
+* 추가하고자 하는 모든 글자를 UTF-8로 저장한 텍스트 파일; 글자 셋
+    * [KS1001](files/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/KS1001.txt) (오른쪽 클릭하여 다른 이름으로 저장)
+* BMFont 실행이 안될 때 버그패치 된 실행파일 (1.14 rev.19 32bit)
+    * [BMFont.exe](files/FontAsset/bmfont.exe) (오른쪽 클릭하여 다른 이름으로 저장)
+* HxD
+    * [제작자 홈페이지](https://mh-nexus.de/en/hxd/)
+* notepad++
+    * [제작자 홈페이지](https://notepad-plus-plus.org/download)
