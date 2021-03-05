@@ -14,10 +14,10 @@ Text Mesh Pro 폰트 엔진은 게임 내에서 정적으로 사용하는 폰트
 ## 폰트 수동으로 추가하기
 폰트를 자동으로 생성하는 도구를 추가하기 전에 폰트를 수동으로 추가할 수 있는 임시 방법입니다.
 * [공통준비물](https://github.com/dmc31a42/UnityL10nTool/wiki/Font-Asset-ko-KR#%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8-%EB%B3%84-%ED%8F%B0%ED%8A%B8-%EC%83%9D%EC%84%B1%EC%8B%9C-%EA%B3%B5%ED%86%B5-%EC%A4%80%EB%B9%84%EB%AC%BC)
-* 유니티 엔진 2018.2 버전
+* 유니티 엔진 2018.2.21f1 버전 [Unity 다운로드 아카이브](https://unity3d.com/get-unity/download/archive)
 
 이 필요합니다.
-### 1. 유니티 엔진 2018.2으로 TextMesh Pro 폰트 에셋이 포함된 게임 빌드
+### 1. 유니티 엔진 2018.2.21f1으로 TextMesh Pro 폰트 에셋이 포함된 게임 빌드
 1. 새 프로젝트를 하나 만듧니다.
 
 ![Create new unity project](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.1-Create-Project.png)
@@ -26,15 +26,15 @@ Text Mesh Pro 폰트 엔진은 게임 내에서 정적으로 사용하는 폰트
 
 ![Drag and drop font file and charactor set file from explorer to unity editor(Project->Assets tab).](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.2-FontTTF-CharactorsFile-Import.png)
 
-3. 유니티 에디터에서 Asset Store 창에 'TextMesh Pro'를 검색하면 동일한 이름의 에셋이 하나 표시됩니다. 이를 클릭해서 해당 에셋 항목으로 갑니다.
+3. Window-Package Manager를 엽니다.
 
-![In 'Asset Store', search 'TextMesh Pro' and will be show as same name. click it.](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.3-AssetStore-TextMeshPro.png)
+!['Window'->'Package Manager'. click it.](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.3-Window-Package-Manager.png)
 
-4. 해당 에셋 항목에서 다운로드를 클릭하여 해당 에셋을 다운받습니다.
+4. TextMesh Pro의 버전이 1.2.4인지 확인합니다. 아니라면 1.2.4버전을 선택한 후 Update to 버튼을 클릭합니다.
 
-![Click 'Download' button of 'TextMesh Pro' asset](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.4-AssetStore-TextMeshPro-Download.png)
+![Check Version 1.2.4 of 'TextMesh Pro' asset](images/FontAsset/TMPFontAsset/Add-New-Font-by-Manual/1.4-TextMeshPro-Version.png)
 
-5. 다운이 완료되었으면 Window->TextMesh Pro->Import TMP Essential Resources에 들어가서 Import Unity Package 창에서 Import를 클릭하여 본 프로젝트에 TextMesh Pro를 임포트한다.
+5. 확인한 후 Package Manager 창을 닫고 Window->TextMesh Pro->Import TMP Essential Resources에 들어가서 Import Unity Package 창에서 Import를 클릭하여 본 프로젝트에 TextMesh Pro를 임포트한다.
 
 (만약 폰트 에셋의 생성 또는 빌드에 실패할 경우 프로젝트에 있는 'TestMesh Pro' 폴더를 삭제하고 위의 작업을 다시한 후 Window->TextMesh Pro->Project Files GUID Remapping Tool에 들어가서 Scan Project Files->Save Modified Project Files를 클릭하고 작업중인 Scene과 Project를 저장한 후 유니티 에디터를 껐다가 다시 실행한다.)
 
